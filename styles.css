@@ -59,6 +59,32 @@ body {
   background: rgba(31, 26, 21, 0.08);
 }
 
+.mode-switch {
+  margin-top: 16px;
+  display: inline-flex;
+  gap: 8px;
+  background: rgba(31, 26, 21, 0.08);
+  border-radius: 12px;
+  padding: 6px;
+}
+
+.mode-btn {
+  border: 0;
+  border-radius: 9px;
+  padding: 8px 12px;
+  font: inherit;
+  font-weight: 700;
+  background: transparent;
+  cursor: pointer;
+  color: rgba(31, 26, 21, 0.75);
+}
+
+.mode-btn.active {
+  background: #fff;
+  color: #1f1a15;
+  box-shadow: 0 4px 14px rgba(31, 26, 21, 0.12);
+}
+
 .scoreboard {
   margin-top: 22px;
   display: grid;

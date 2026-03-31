@@ -17,12 +17,17 @@
       <section class="hero">
         <p class="chip">3 VONG - THANG 2 LA VO DICH</p>
         <h1>OAN TU TI</h1>
-        <p class="subtitle">Ban dau voi may. Moi luot chon 1 trong 3 nuoc di.</p>
+        <p id="subtitle" class="subtitle">Ban dau voi may. Moi luot chon 1 trong 3 nuoc di.</p>
+      </section>
+
+      <section class="mode-switch" aria-label="Che do choi">
+        <button id="modePvc" class="mode-btn active" type="button">Nguoi vs May</button>
+        <button id="modePvp" class="mode-btn" type="button">Nguoi vs Nguoi</button>
       </section>
 
       <section class="scoreboard" aria-live="polite">
         <div class="score-card player">
-          <p>Nguoi choi</p>
+          <p id="leftName">Nguoi choi</p>
           <span id="playerScore">0</span>
         </div>
         <div class="round-card">
@@ -30,7 +35,7 @@
           <span id="round">1/3</span>
         </div>
         <div class="score-card bot">
-          <p>May</p>
+          <p id="rightName">May</p>
           <span id="botScore">0</span>
         </div>
       </section>
@@ -43,11 +48,11 @@
 
       <section class="arena" aria-live="polite">
         <div>
-          <p>Ban chon</p>
+          <p id="leftPickLabel">Ban chon</p>
           <h2 id="playerPick">-</h2>
         </div>
         <div>
-          <p>May chon</p>
+          <p id="rightPickLabel">May chon</p>
           <h2 id="botPick">-</h2>
         </div>
       </section>
